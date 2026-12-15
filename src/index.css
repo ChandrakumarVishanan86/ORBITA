@@ -1,6 +1,0 @@
-@import "tailwindcss";
-html,body,#root{height:100%;margin:0;background:#02030a;color:#e6ecff;font-family:Figtree,system-ui,sans-serif;overflow:hidden}
-.glass{background:rgba(10,14,38,.58);backdrop-filter:blur(14px);border:1px solid rgba(140,160,255,.2);border-radius:18px}
-.logo{font-family:Syncopate,sans-serif;letter-spacing:.18em}
-button{cursor:pointer}button:focus-visible,select:focus-visible{outline:2px solid #7dd3fc;outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
